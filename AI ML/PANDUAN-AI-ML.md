@@ -20,23 +20,20 @@
 ### Peta Ekosistem AI/ML Python
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                    EKOSISTEM AI/ML PYTHON                             │
-├──────────────┬───────────────┬───────────────┬──────────────────────┤
-│  DATA       │   TRAINING    │  VISUALISASI  │     DEPLOYMENT      │
-├──────────────┼───────────────┼───────────────┼──────────────────────┤
-│ NumPy        │ PyTorch       │ Matplotlib    │ ONNX Runtime        │
-│ Pandas       │ TensorFlow    │ TensorBoard   │ FastAPI             │
-│ Polars       │ JAX           │ Weights&Bias  │ Flask               │
-│ Dask         │ scikit-learn  │ MLflow        │ TF Serving          │
-├──────────────┼───────────────┼───────────────┼──────────────────────┤
-│ COMPUTER     │    NLP        │   GENERATIVE  │      MLOPS         │
-│ VISION       │               │               │                    │
-├──────────────┼───────────────┼───────────────┼──────────────────────┤
-│ OpenCV       │ Transformers  │ Hugging Face  │ Docker              │
-│ YOLOv8      │ spaCy         │ Diffusers     │ Kubernetes          │
-│ Detectron2  │ NLTK          │ GANs          │ CI/CD               │
-└──────────────┴───────────────┴───────────────┴──────────────────────┘
+┌──────────────────┬──────────────────┬──────────────────┬──────────────────┐
+│      DATA        │     TRAINING     │   VISUALISASI    │    DEPLOYMENT    │
+├──────────────────┼──────────────────┼──────────────────┼──────────────────┤
+│ NumPy            │ PyTorch          │ Matplotlib       │ ONNX Runtime     │
+│ Pandas           │ TensorFlow       │ TensorBoard      │ FastAPI          │
+│ Polars           │ JAX              │ Weights&Bias     │ Flask            │
+│ Dask             │ scikit-learn     │ MLflow           │ TF Serving       │
+├──────────────────┼──────────────────┼──────────────────┼──────────────────┤
+│ COMPUTER VISION  │      NLP         │   GENERATIVE     │      MLOPS       │
+├──────────────────┼──────────────────┼──────────────────┼──────────────────┤
+│ OpenCV           │ Transformers     │ Hugging Face     │ Docker           │
+│ YOLOv8           │ spaCy            │ Diffusers        │ Kubernetes       │
+│ Detectron2       │ NLTK             │ GANs             │ CI/CD            │
+└──────────────────┴──────────────────┴──────────────────┴──────────────────┘
 ```
 
 ### Instalasi Semua Library
