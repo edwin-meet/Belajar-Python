@@ -1,0 +1,23 @@
+# File sementara dari testing/demo
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.db
+*.sqlite
+*.xlsx
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
