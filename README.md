@@ -29,23 +29,23 @@ Python/
 │   └── 07_api_client.py          (HTTP requests demo)
 │
 ├── 📂 Data Analysis/         ← Analisis data & Machine Learning
-    ├── README.md
-    ├── PANDUAN-DATA-ANALYSIS.md  ← 9 bab (NumPy → Pipeline)
-    ├── 01_numpy_basics.py        (Array, statistik, aljabar linear)
-    ├── 02_pandas_dataframes.py   (DataFrame, groupby, merge)
-    ├── 03_visualization.py       (Matplotlib, Seaborn, dashboard)
-    ├── 04_scikit_learn_ml.py     (Regresi, klasifikasi, clustering)
-    └── 05_pipeline_lengkap.py    (Pipeline lengkap: load → ML model)
+│   ├── README.md
+│   ├── PANDUAN-DATA-ANALYSIS.md  ← 9 bab (NumPy → Pipeline)
+│   ├── 01_numpy_basics.py        (Array, statistik, aljabar linear)
+│   ├── 02_pandas_dataframes.py   (DataFrame, groupby, merge)
+│   ├── 03_visualization.py       (Matplotlib, Seaborn, dashboard)
+│   ├── 04_scikit_learn_ml.py     (Regresi, klasifikasi, clustering)
+│   └── 05_pipeline_lengkap.py    (Pipeline lengkap: load → ML model)
 │
 ├── 📂 AI ML/                 ← Deep Learning & AI Modern
-    ├── README.md
-    ├── PANDUAN-AI-ML.md        ← 11 bab (PyTorch → MLOps)
-    ├── 01_pytorch_basics.py      (Tensor, autograd, neural network)
-    ├── 02_cnn_image_classifier.py(CNN, transfer learning)
-    ├── 03_computer_vision_opencv.py(OpenCV: filter, edge, contours)
-    ├── 04_nlp_transformers.py    (NLP: BERT, TF-IDF, sentiment)
-    ├── 05_xgboost_lightgbm.py    (XGBoost vs LightGBM comparison)
-    └── 06_model_deployment.py    (FastAPI + ONNX deployment)
+│   ├── README.md
+│   ├── PANDUAN-AI-ML.md        ← 11 bab (PyTorch → MLOps)
+│   ├── 01_pytorch_basics.py      (Tensor, autograd, neural network)
+│   ├── 02_cnn_image_classifier.py(CNN, transfer learning)
+│   ├── 03_computer_vision_opencv.py(OpenCV: filter, edge, contours)
+│   ├── 04_nlp_transformers.py    (NLP: BERT, TF-IDF, sentiment)
+│   ├── 05_xgboost_lightgbm.py    (XGBoost vs LightGBM comparison)
+│   └── 06_model_deployment.py    (FastAPI + ONNX deployment)
 │
 ├── 📂 Real-Time IoT/         ← Monitoring, IoT & Automation
 │   ├── README.md
@@ -56,16 +56,16 @@ Python/
 │   └── 04_full_pipeline.py         (Camera → AI → MQTT → Dashboard)
 │
 └── 📂 Game Dev/              ← Game development & interaktif
-    ├── README.md
-    ├── PANDUAN-GAME-DEV.md     ← 10 bab (Pygame → Procedural Gen)
-    ├── 01_pygame_basics.py         (Window, sprite, event loop)
-    ├── 02_input_controls.py        (Keyboard, mouse, joystick)
-    ├── 03_collision_physics.py     (AABB collision, Pymunk physics)
-    ├── 04_audio_system.py          (Music, SFX, audio visualizer)
-    ├── 05_platformer_demo.py       (Side-scrolling platformer game)
-    ├── 06_arcade_framework.py      (Arcade: sprite lists, tilemap)
-    ├── 07_panda3d_3d.py            (3D rendering, lighting, animation)
-    └── 08_game_ai_pathfinding.py   (A* pathfinding, NPC FSM AI)
+│   ├── README.md
+│   ├── PANDUAN-GAME-DEV.md     ← 10 bab (Pygame → Procedural Gen)
+│   ├── 01_pygame_basics.py         (Window, sprite, event loop)
+│   ├── 02_input_controls.py        (Keyboard, mouse, joystick)
+│   ├── 03_collision_physics.py     (AABB collision, Pymunk physics)
+│   ├── 04_audio_system.py          (Music, SFX, audio visualizer)
+│   ├── 05_platformer_demo.py       (Side-scrolling platformer game)
+│   ├── 06_arcade_framework.py      (Arcade: sprite lists, tilemap)
+│   ├── 07_panda3d_3d.py            (3D rendering, lighting, animation)
+│   └── 08_game_ai_pathfinding.py   (A* pathfinding, NPC FSM AI)
 
 ---
 
