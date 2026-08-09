@@ -37,14 +37,14 @@ Contoh nyata:
 ### Stack Teknologi yang Akan Dipelajari
 
 ```
-┌─────────────┐     ┌──────────────┐     ┌─────────────┐
-│  INPUT      │────▶│  PROCESSING  │────▶│   OUTPUT    │
-│             │     │              │     │             │
-│ • RTSP Cam  │     │ • YOLOv8     │     │ • MQTT     │
-│ • USB Cam   │     │ • OpenCV     │     │ • Node-RED │
-│ • Sensor IoT│     │ • PyTorch    │     │ • Grafana  │
-│ • WebSocket │     │ • ONNX RT    │     │ • WebRTC   │
-└─────────────┘     └──────────────┘     └─────────────┘
+┌──────────────┐      ┌──────────────┐      ┌──────────────┐
+│    INPUT     │ ────▶│  PROCESSING  │ ────▶│    OUTPUT    │
+│              │      │              │      │              │
+│ • RTSP Cam   │      │ • YOLOv8     │      │ • MQTT       │
+│ • USB Cam    │      │ • OpenCV     │      │ • Node-RED   │
+│ • Sensor IoT │      │ • PyTorch    │      │ • Grafana    │
+│ • WebSocket  │      │ • ONNX RT    │      │ • WebRTC     │
+└──────────────┘      └──────────────┘      └──────────────┘
 ```
 
 ### Instalasi Dependencies
@@ -73,33 +73,33 @@ pip install Pillow numpy pandas
 ### Pipeline End-to-End
 
 ```
-┌──────────────┐    RTSP/USB     ┌───────────────┐    Frame      ┌───────────────┐
-│   KAMERA     │ ──────────────▶ │   CAPTURE &   │ ────────────▶ │   DETEKSI     │
-│  Hikvision/  │                 │   PREPROCESS  │               │   YOLOv8      │
-│  IP Camera   │                 │   OpenCV      │               │   PyTorch/GPU │
-└──────────────┘                 └───────────────┘               └───────┬───────┘
-                                                                        │
-                    ┌───────────────────────────────────────────────────┤
-                    │                                                   │
-                    ▼                                                   ▼
-            ┌───────────────┐                                 ┌───────────────┐
-            │   MQTT PUBLISH│                                 │  WEBRTC       │
-            │   (paho-mqtt) │                                 │  Streaming    │
-            │               │                                 │  (aiortc)     │
-            └───────┬───────┘                                 └───────────────┘
-                    │                                                   │
-                    ▼                                                   ▼
-            ┌───────────────┐                                 ┌───────────────┐
-            │   NODE-RED    │                                 │   BROWSER     │
-            │  Dashboard    │                                 │  Live View    │
-            └───────┬───────┘                                 └───────────────┘
+┌──────────────┐   RTSP/USB    ┌──────────────┐   Frame      ┌──────────────┐
+│    KAMERA    │ ────────────▶ │   CAPTURE &  │ ───────────▶ │    DETEKSI   │
+│  Hikvision/  │               │   PREPROCESS │              │    YOLOv8    │
+│  IP Camera   │               │    OpenCV    │              │ PyTorch/GPU  │
+└──────────────┘               └──────────────┘              └───────┬──────┘
+                                                                     │
+                    ┌────────────────────────────────────────────────┤
+                    │                                                │
+                    ▼                                                ▼
+            ┌──────────────┐                                ┌──────────────┐
+            │  MQTT PUBLISH│                                │   WEBRTC     │
+            │  (paho-mqtt) │                                │  Streaming   │
+            │              │                                │   (aiortc)   │
+            └───────┬──────┘                                └──────────────┘
+                    │                                                │
+                    ▼                                                ▼
+            ┌──────────────┐                                ┌──────────────┐
+            │   NODE-RED   │                                │    BROWSER   │
+            │  Dashboard   │                                │   Live View  │
+            └───────┬──────┘                                └──────────────┘
                     │
                     ▼
-            ┌───────────────┐
-            │  GRAFANA/     │
-            │  INFLUXDB     │
-            │  Time-Series  │
-            └───────────────┘
+            ┌──────────────┐
+            │   GRAFANA/   │
+            │   INFLUXDB   │
+            │  Time-Series │
+            └──────────────┘
 ```
 
 ### Komponen Utama
@@ -140,25 +140,25 @@ pip install ultralytics
 ### Cara Kerja YOLOv8
 
 ```
-Input Image (640x640) 
+Input Image (640x640)
     │
     ▼
 ┌─────────────┐
-│  Backbone   │ ← Ekstraksi fitur (CSPDarknet)
+│   Backbone  │ ← Ekstraksi fitur (CSPDarknet)
 │  (Feature   │
 │  Extractor) │
 └──────┬──────┘
        │
        ▼
 ┌─────────────┐
-│   Neck      │ ← PAN-FPN (feature pyramid)
+│    Neck     │ ← PAN-FPN (feature pyramid)
 │  (FPN + PAN)│
 └──────┬──────┘
        │
        ▼
 ┌─────────────┐
-│  Head       │ ← Prediksi: bounding box + class
-│  (Detect)   │
+│    Head     │ ← Prediksi: bounding box + class
+│   (Detect)  │
 └──────┬──────┘
        │
        ▼
@@ -417,10 +417,10 @@ pip install aiortc
 ### Cara Kerja aiortc
 
 ```
-┌─────────────┐    Python      ┌──────────────┐    WebRTC     ┌─────────────┐
-│  OpenCV     │ ─── frame ───▶ │  aiortc      │ ───────────▶ │   Browser   │
-│  Capture    │                │  Transform   │              │   (HTML5)   │
-└─────────────┘                └──────────────┘               └─────────────┘
+┌─────────────┐   Python      ┌─────────────┐   WebRTC     ┌─────────────┐
+│  OpenCV     │ ── frame ───▶ │   aiortc    │ ──────────▶ │   Browser   │
+│  Capture    │               │  Transform  │             │   (HTML5)   │
+└─────────────┘               └─────────────┘             └─────────────┘
 ```
 
 ### Contoh: Stream Webcam ke Browser
@@ -513,12 +513,12 @@ class RtspVideoTrack(VideoStreamTrack):
 #### Arsitektur MQTT
 
 ```
-┌──────────┐     Publish      ┌─────────────┐     Subscribe    ┌──────────┐
-│  PUBLISHER│ ──────────────▶ │   BROKER    │ ──────────────▶ │ SUBSCRIBER│
-│           │                 │             │                 │           │
-│ Python    │    "deteksi/orang"│ Mosquitto │    "deteksi/#"  │ Node-RED  │
-│ Script    │                 │ (localhost) │                 │ Dashboard │
-└──────────┘                  └─────────────┘                 └──────────┘
+┌───────────┐   Publish     ┌─────────────┐   Subscribe    ┌───────────┐
+│ PUBLISHER │ ────────────▶ │   BROKER    │ ─────────────▶ │ SUBSCRIBER│
+│           │               │             │                │           │
+│  Python   │  "deteksi/orang"│ Mosquitto  │  "deteksi/#"   │ Node-RED  │
+│  Script   │               │ (localhost) │                │ Dashboard │
+└───────────┘               └─────────────┘                └───────────┘
 ```
 
 ### Instalasi MQTT Broker & Client

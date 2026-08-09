@@ -20,16 +20,14 @@
 Web development adalah proses membuat dan memelihara website/web application yang berjalan di internet. Terdiri dari 3 bagian utama:
 
 ```
-┌─────────────────────────────────────────────┐
-│              WEB APPLICATION                 │
-├──────────────┬──────────────┬───────────────┤
-│   FRONTEND   │    BACKEND   │   DATABASE    │
-│  (Client-Side)│  (Server-Side)│   (Storage)  │
-│              │              │               │
-│ HTML/CSS/JS  │ Python       │ SQLite/MySQL  │
-│ React/Vue    │ Flask/Django │ PostgreSQL    │
-│ UI/UX        │ API          │ MongoDB       │
-└──────────────┴──────────────┴───────────────┘
+┌──────────────────┬──────────────────┬──────────────────┐
+│     FRONTEND     │      BACKEND     │     DATABASE     │
+│   (Client-Side)  │   (Server-Side)  │    (Storage)     │
+├──────────────────┼──────────────────┼──────────────────┤
+│ HTML/CSS/JS      │ Python           │ SQLite/MySQL     │
+│ React/Vue        │ Flask/Django     │ PostgreSQL       │
+│ UI/UX            │ API              │ MongoDB          │
+└──────────────────┴──────────────────┴──────────────────┘
 ```
 
 ### Frontend vs Backend
@@ -591,26 +589,26 @@ document.getElementById('submit-btn').addEventListener('click', () => {
 ### Arsitektur Lengkap
 
 ```
-┌──────────────────────────────────────────────┐
-│              BROWSER (Frontend)               │
-│  HTML + CSS + JavaScript                      │
-│         │                                    │
-│    fetch('/api/users')                        │
-└─────────┼────────────────────────────────────┘
-          │ HTTP Request (JSON)
-          ▼
-┌──────────────────────────────────────────────┐
-│           WEB SERVER (Backend - Flask)        │
-│  Routes → Controllers → Services              │
-│         │                                    │
-│    Query Database                             │
-└─────────┼────────────────────────────────────┘
-          │ SQL
-          ▼
-┌──────────────────────────────────────────────┐
-│            DATABASE (SQLite/MySQL)            │
-│  Tables: users, posts, comments               │
-└──────────────────────────────────────────────┘
+┌─────────────────────────────────────────┐
+│          BROWSER (Frontend)              │
+│  HTML + CSS + JavaScript                 │
+│         │                                │
+│    fetch('/api/users')                   │
+└────────┬─────────────────────────────────┘
+         │ HTTP Request (JSON)
+         ▼
+┌─────────────────────────────────────────┐
+│       WEB SERVER (Backend - Flask)       │
+│  Routes → Controllers → Services         │
+│         │                                │
+│    Query Database                        │
+└────────┬─────────────────────────────────┘
+         │ SQL
+         ▼
+┌─────────────────────────────────────────┐
+│        DATABASE (SQLite/MySQL)           │
+│  Tables: users, posts, comments          │
+└─────────────────────────────────────────┘
 ```
 
 ### Contoh Proyek Full-Stack: Blog Sederhana
