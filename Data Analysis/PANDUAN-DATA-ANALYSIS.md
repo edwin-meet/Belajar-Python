@@ -18,14 +18,14 @@
 ### Stack Data Science Python
 
 ```
-┌──────────────────┬──────────────────┬──────────────────┬──────────────────┐
-│       INPUT      │     PROCESS      │    VISUALIZE     │ MODEL & PREDICT  │
-├──────────────────┼──────────────────┼──────────────────┼──────────────────┤
-│ Pandas           │ NumPy            │ Matplotlib       │ Scikit-learn     │
-│ Dask             │ SciPy            │ Seaborn          │ XGBoost          │
-│ SQL              │ Polars           │ Plotly           │ TensorFlow/PyTorch│
-│ API              │                  │                  │                  │
-└──────────────────┴──────────────────┴──────────────────┴──────────────────┘
+┌─────────────────────┬─────────────────────┬─────────────────────┬─────────────────────┐
+│        INPUT        │       PROCESS       │      VISUALIZE      │   MODEL & PREDICT   │
+├─────────────────────┼─────────────────────┼─────────────────────┼─────────────────────┤
+│ Pandas              │ NumPy               │ Matplotlib          │ Scikit-learn        │
+│ Dask                │ SciPy               │ Seaborn             │ XGBoost             │
+│ SQL                 │ Polars              │ Plotly              │ TensorFlow/PyTorch  │
+│ API                 │                     │                     │                     │
+└─────────────────────┴─────────────────────┴─────────────────────┴─────────────────────┘
 ```
 
 ### Instalasi Semua Library
