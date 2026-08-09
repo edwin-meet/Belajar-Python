@@ -38,7 +38,7 @@ Contoh nyata:
 
 ```
 ┌──────────────┐      ┌──────────────┐      ┌──────────────┐
-│    INPUT     │ ────▶│  PROCESSING  │ ────▶│    OUTPUT    │
+│    INPUT     │ ---> │  PROCESSING  │ ---> │    OUTPUT    │
 │              │      │              │      │              │
 │ • RTSP Cam   │      │ • YOLOv8     │      │ • MQTT       │
 │ • USB Cam    │      │ • OpenCV     │      │ • Node-RED   │
@@ -74,7 +74,7 @@ pip install Pillow numpy pandas
 
 ```
 ┌──────────────┐   RTSP/USB    ┌──────────────┐   Frame      ┌──────────────┐
-│    KAMERA    │ ────────────▶ │   CAPTURE &  │ ───────────▶ │    DETEKSI   │
+│    KAMERA    │ -------->      │   CAPTURE &  │ ------->   │    DETEKSI   │
 │  Hikvision/  │               │   PREPROCESS │              │    YOLOv8    │
 │  IP Camera   │               │    OpenCV    │              │ PyTorch/GPU  │
 └──────────────┘               └──────────────┘              └───────┬──────┘
@@ -418,7 +418,7 @@ pip install aiortc
 
 ```
 ┌─────────────┐   Python      ┌─────────────┐   WebRTC     ┌─────────────┐
-│  OpenCV     │ ── frame ───▶ │   aiortc    │ ──────────▶ │   Browser   │
+│  OpenCV     │ --frame-->      │   aiortc    │ ---------> │   Browser   │
 │  Capture    │               │  Transform  │             │   (HTML5)   │
 └─────────────┘               └─────────────┘             └─────────────┘
 ```
@@ -514,7 +514,7 @@ class RtspVideoTrack(VideoStreamTrack):
 
 ```
 ┌───────────┐   Publish     ┌─────────────┐   Subscribe    ┌───────────┐
-│ PUBLISHER │ ────────────▶ │   BROKER    │ ─────────────▶ │ SUBSCRIBER│
+│ PUBLISHER │ -------->     │   BROKER    │ ---------->  │ SUBSCRIBER│
 │           │               │             │                │           │
 │  Python   │  "deteksi/orang"│ Mosquitto  │  "deteksi/#"   │ Node-RED  │
 │  Script   │               │ (localhost) │                │ Dashboard │
@@ -698,9 +698,9 @@ return msg;
 ### Arsitektur Monitoring Stack
 
 ```
-Python Script ──MQTT──▶ Node-RED ──HTTP──▶ InfluxDB (Time-Series DB)
+Python Script --MQTT--> Node-RED --HTTP--> InfluxDB (Time-Series DB)
                                                       │
-                                               Grafana ◀────────┘
+                                               Grafana <--------┘
                                               (Visualization)
 ```
 

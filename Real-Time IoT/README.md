@@ -93,7 +93,7 @@ Baca [PANDUAN-REAL-TIME-IOT.md](PANDUAN-REAL-TIME-IOT.md) untuk penjelasan detai
 
 ```
 ┌─────────────┐     ┌──────────────┐     ┌─────────────┐
-│  INPUT      │────▶│  PROCESSING  │────▶│   OUTPUT    │
+│  INPUT      │ ---> │  PROCESSING  │ ---> │   OUTPUT    │
 │             │     │              │     │             │
 │ • RTSP Cam  │     │ • YOLOv8     │     │ • MQTT     │
 │ • USB Cam   │     │ • OpenCV     │     │ • Node-RED │

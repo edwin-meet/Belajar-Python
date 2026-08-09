@@ -54,15 +54,15 @@ Web development adalah proses membuat dan memelihara website/web application yan
 ```
 Browser (Client)                    Server (Backend)              Database
      │                                    │                           │
-     │──── HTTP GET /home ───────────────>│                           │
-     │                                    │──── Query users ─────────>│
-     │                                    │<── Data users ──────────│
-     │<── HTML Page ──────────────────────│                           │
+     │ ---- HTTP GET /home ----------->  │                           │
+     │                                    │ ---- Query users --------> │
+     │                                    │ <-- Data users -----------│
+     │ <-- HTML Page -------------------- │                           │
      │                                    │                           │
-     │──── POST /login {user, pass} ─────>│                           │
-     │                                    │──── Check credentials ──>│
-     │                                    │<── User found ──────────│
-     │<── JSON {token: "abc123"} ─────────│                           │
+     │ ---- POST /login {user, pass} ---> │                           │
+     │                                    │ ---- Check credentials -->│
+     │                                    │ <-- User found -----------│
+     │ <-- JSON {token: "abc123"} -------- │                           │
 ```
 
 ### HTTP Methods
